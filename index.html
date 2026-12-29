@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eff7ff">
+<meta name="description" content="ساخت در و پنجره UPVC های‌ویندور. قطعات یک پنجره را باز کنید و نحوهٔ قرار گرفتن شیشه و گالوانیزه را ببینید.">
+<title>های‌ویندور | در و پنجره UPVC</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preload" href="profile.webp" as="image">
+<link rel="preload" href="vazirmatn-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="estimate.css">
+<script defer src="site.js"></script>
+<script defer src="rates.js"></script>
+<script defer src="estimate.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="phone" viewBox="0 0 24 24"><path d="M3.3 4.1 6 2.8c.65-.26 1.53-.1 1.88.66l2.04 4.2a1.6 1.6 0 0 1-.34 1.85L8 11.07c1.25 2.36 2.7 3.8 5 5.02l1.56-1.6a1.7 1.7 0 0 1 1.84-.35l4.18 2.02c.76.36.98 1.27.66 1.98L20 20.75c-.4.8-1.24 1.18-2.14 1.03C9 20.26 3.6 14.8 2.24 6.28a2.1 2.1 0 0 1 1.06-2.18Z"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.6Q6 2.8 7.7 3.8L20 11.1Q21.4 12 20 12.9L7.7 20.2Q6 21.2 6 19.4Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7.5 5v14m9-14v14"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M4.6 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v.6"/></symbol>
+</svg>
+<header>
+ <div class="wrap top" dir="ltr">
+  <a href="#home" class="brand"><img src="hiwindoor.svg" alt="HIWINDOOR"></a>
+  <nav id="menu" dir="rtl">
+   <a href="#home" data-text="home"></a><a href="#parts" data-text="parts"></a>
+   <a href="#styles" data-text="styles"></a><a href="#about" data-text="about"></a>
+  </nav>
+  <div class="tools"><button id="lang"><svg><use href="#globe"/></svg><span>EN</span></button>
+   <a href="#estimate" class="contact"><span data-text="contact"></span><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h.1m3.9 0h.1m3.9 0h.1M8 17h.1m3.9 0h.1m3.9 0h.1"/></svg></a>
+   <button id="burger" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+ </div>
+</header>
+<main>
+<section id="home">
+ <div class="stage">
+  <div class="light" aria-hidden="true"></div>
+  <div class="wrap screen">
+   <div class="story">
+    <div class="eyebrow"><i></i><span data-text="tag"></span></div>
+    <div class="words">
+     <h1><span>مهندسی</span><strong>یک پنجره</strong></h1>
+     <p id="subtitle"></p>
+    </div>
+    <div class="actions">
+     <button id="auto"><svg><use href="#play"/></svg><span></span></button>
+     <button id="next"><span class="mouse"></span><span data-text="scroll"></span></button>
+    </div>
+   </div>
+   <div class="product">
+    <div id="object">
+     <canvas width="1000" height="1000" role="img"></canvas>
+     <div id="pins">
+      <button style="--x:61%;--y:28%" data-stop="2"></button>
+      <button style="--x:76%;--y:46%" data-stop="1"></button>
+      <button style="--x:24%;--y:78%" data-stop="3"></button>
+     </div>
+    </div>
+   </div>
+   <div class="timeline" id="parts">
+    <div class="counter" dir="ltr"><b>01</b><span>/</span>06</div>
+    <div class="track"><div class="rail"></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="estimate" aria-labelledby="calcTitle">
+ <div class="wrap">
+  <div class="eyebrow"><i></i><span data-c="kicker"></span></div>
+  <div class="calcTitle"><h2 id="calcTitle" data-c="heading"></h2><p class="sample" data-c="sample"></p></div>
+  <div class="config">
+   <div id="options">
+    <div id="kind" class="choices"></div>
+    <div class="dimensions">
+     <label><span data-c="width"></span><input id="width" inputmode="decimal" maxlength="7" value="140"></label>
+     <label><span data-c="height"></span><input id="height" inputmode="decimal" maxlength="7" value="120"></label>
+     <label><span data-c="qty"></span><input id="qty" inputmode="numeric" maxlength="3" value="1"></label>
+    </div>
+    <div id="qtyError" role="alert"></div>
+    <div class="optLabel" data-c="opening"></div>
+    <div id="opening" class="choices"></div>
+    <label class="optLabel" for="layout" data-c="layout"></label>
+    <select id="layout"></select>
+    <div class="optLabel" data-c="finish"></div>
+    <div id="finish" class="choices"></div>
+    <div class="selects">
+     <label><span data-c="profile"></span><select id="profile"></select></label>
+     <label><span data-c="glass"></span><select id="glass"></select></label>
+    </div>
+    <label class="check"><input type="checkbox" id="install"><span data-c="install"></span></label>
+   </div>
+   <aside id="summary">
+    <div id="drawing"></div>
+    <div id="spec"></div>
+    <div class="cost"><span data-c="unit"></span><b id="unit"></b></div>
+    <details><summary data-c="detail"></summary><div id="breakdown"></div></details>
+    <div class="cost total"><span data-c="amount"></span><b id="amount" aria-live="polite"></b></div>
+    <button id="addLine"></button>
+    <button id="cancel" data-c="cancel" hidden></button>
+    <small data-c="disclaimer"></small>
+   </aside>
+  </div>
+  <div id="quote" hidden>
+   <h3 data-c="yourList"></h3>
+   <div id="items"></div>
+   <div class="cost total"><span data-c="grand"></span><b id="grand"></b></div>
+   <div class="quoteTools"><button id="print" data-c="print"></button><button id="copy" data-c="copy"></button><a href="#contact" data-c="final"></a></div>
+   <small id="status" role="status"></small>
+  </div>
+  <div class="mobileTotal"><span data-c="amount"></span><b></b></div>
+ </div>
+</section>
+<section id="styles">
+ <div class="photos"><img src="courtyard.webp" loading="lazy" alt=""><img src="apartment.webp" loading="lazy" alt=""><img src="mountain.webp" loading="lazy" alt=""></div>
+ <div class="wrap gallery">
+  <div class="eyebrow"><i></i><span data-text="inspo"></span></div>
+  <div class="tabs">
+   <button><svg viewBox="0 0 32 26"><rect x="1" y="2" width="30" height="22"/><path d="M15 2v22M18 2v22M12 12v3"/></svg><span></span></button>
+   <button><svg viewBox="0 0 32 26"><rect x="1" y="2" width="30" height="22"/><path d="m2 3 19 10-19 10M22 2v22"/></svg><span></span></button>
+   <button><svg viewBox="0 0 32 26"><rect x="1" y="2" width="30" height="22"/><path d="m12 15 6-7m-2 10 5-6"/></svg><span></span></button>
+  </div>
+  <div class="galleryText" aria-live="polite"><h2></h2><p></p></div>
+ </div>
+</section>
+<footer id="about">
+ <div class="wrap">
+  <div class="contactGrid">
+   <div><div class="eyebrow"><i></i><span data-text="about"></span></div>
+    <h2 data-text="who"></h2><p data-text="intro"></p>
+   </div>
+   <div id="contact">
+    <span data-text="help"></span>
+    <div dir="ltr"><a href="tel:+989125233007">0912 523 3007</a><button id="copyNumber"><svg><use href="#copy"/></svg></button></div>
+    <a class="call" href="tel:+989125233007"><svg><use href="#phone"/></svg><span data-text="call"></span></a>
+    <small role="status"></small>
+   </div>
+  </div>
+  <div class="foot"><a href="#home" class="brand"><img alt="HIWINDOOR" src="hiwindoor.svg"></a><span data-text="notice"></span><a href="#home" data-text="back"></a></div>
+ </div>
+</footer>
+</main>
+</body></html>
